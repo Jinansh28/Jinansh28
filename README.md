@@ -10,6 +10,8 @@ I'm Jinansh Jain, a software developer studying Electronics and Communication En
 ## GitHub Analytics
 
 <picture>
+  <source media="(max-width: 520px) and (prefers-color-scheme: dark)" srcset="./assets/analytics/activity-mobile-dark.svg">
+  <source media="(max-width: 520px)" srcset="./assets/analytics/activity-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/analytics/activity-dark.svg">
   <img src="./assets/analytics/activity-light.svg" width="800" alt="26-week GitHub contribution heatmap from June 7 through December 5, 2026">
 </picture>
@@ -21,6 +23,8 @@ I'm Jinansh Jain, a software developer studying Electronics and Communication En
 ### Activity overview
 
 <picture>
+  <source media="(max-width: 520px) and (prefers-color-scheme: dark)" srcset="./assets/analytics/overview-mobile-dark.svg">
+  <source media="(max-width: 520px)" srcset="./assets/analytics/overview-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/analytics/overview-dark.svg">
   <img src="./assets/analytics/overview-light.svg" width="800" alt="Public activity mix: 54% commits, 0% code reviews, 23% issues and 23% pull requests.">
 </picture>
@@ -29,57 +33,74 @@ From June 7 through December 5, 2026, GitHub's public search indexed **106 autho
 
 ## Coding Platforms
 
-**716 problems solved across four platforms.** Platform totals and contest ratings are from my [Codolio profile](https://codolio.com/profile/Jinansh), checked December 5, 2026.
+**716 problems solved** on four platforms · [Live Codolio profile](https://codolio.com/profile/Jinansh)
 
 | Platform | Solved | Contest rating |
-| --- | ---: | ---: |
-| [LeetCode](https://leetcode.com/u/Jinansh9/) | 440 | 1,877 (Knight) |
-| [Codeforces](https://codeforces.com/profile/Jinansh9) | 23 | 1,280 |
-| [CodeChef](https://www.codechef.com/users/jinansh9) | 117 | 1,545 (2-star) |
-| [GeeksforGeeks](https://www.geeksforgeeks.org/profile/jinansh9/) | 136 | Unlisted |
+| :--- | ---: | ---: |
+| [LeetCode](https://leetcode.com/u/Jinansh9/) | **440** | 1,877 · Knight |
+| [GeeksforGeeks](https://www.geeksforgeeks.org/profile/jinansh9/) | **136** | Unlisted |
+| [CodeChef](https://www.codechef.com/users/jinansh9) | **117** | 1,545 · 2-star |
+| [Codeforces](https://codeforces.com/profile/Jinansh9) | **23** | 1,280 |
 
-I keep my C++ solutions to GeeksforGeeks Problem of the Day in a public practice repository. [Browse the solutions](https://github.com/Jinansh28/POTD_60Challenge)
+Snapshot from December 5, 2026. My GeeksforGeeks Problem of the Day solutions are available in C++. [Browse solutions](https://github.com/Jinansh28/POTD_60Challenge)
 
 ## Tech Stack
 
-| Area | Technologies |
-| --- | --- |
-| Languages | TypeScript, JavaScript, C++, Solidity, SQL |
-| Frontend | React, Vite, Tailwind CSS |
-| Backend | Node.js, Express, WebSockets |
-| Databases | MongoDB, PostgreSQL |
-| Blockchain | Ethereum, OpenZeppelin, Hardhat, ethers.js |
-| Cloud and DevOps | Docker |
-| Developer tools | Git, Postman |
+| Area | Tools I use |
+| :--- | :--- |
+| **Languages** | `TypeScript` `JavaScript` `C++` `Solidity` `SQL` |
+| **Frontend** | `React` `Vite` `Tailwind CSS` |
+| **Backend** | `Node.js` `Express` `WebSockets` |
+| **Databases** | `MongoDB` `PostgreSQL` |
+| **Blockchain** | `Ethereum` `OpenZeppelin` `Hardhat` `ethers.js` |
+| **DevOps and tooling** | `Docker` `Git` `Postman` |
 
 ## Projects
 
-### CarboCred
+### [CarboCred](https://github.com/Jinansh28/CarboCred)
 
-A marketplace for trading carbon offsets. Two ERC-1155 token IDs keep transferable credits separate from emission debt, so selling an offset cannot transfer the seller's liability. The project connects Solidity contracts to an Express backend and a React frontend. [Explore CarboCred](https://github.com/Jinansh28/CarboCred)
+`Solidity` `Express` `React`
 
-### Co-Vibe
+A marketplace for carbon offsets. Two ERC-1155 token IDs separate transferable credits from emission debt, so selling a credit leaves the seller's liability with the seller.
 
-A shared coding workspace for developers working with AI tools. A Yjs binding connects Monaco Editor to a shared document so concurrent edits can converge. The TypeScript codebase separates the React editor, API, and local runtime. [Explore Co-Vibe](https://github.com/Jinansh28/Co-Vibe)
+### [Co-Vibe](https://github.com/Jinansh28/Co-Vibe)
 
-### YouTube Backend
+`TypeScript` `React` `Yjs` `Monaco`
 
-A Node.js, Express, and MongoDB course project for the account side of a video platform. Express middleware checks JWTs before protected handlers run, and registration accepts separate avatar and cover-image uploads. [Explore YouTube Backend](https://github.com/Jinansh28/YouTube)
+A shared coding workspace for developers using AI tools. A Yjs binding connects Monaco to a shared document so concurrent edits can converge. The web editor, API and local runtime live in separate apps.
+
+### [YouTube Backend](https://github.com/Jinansh28/YouTube)
+
+`Node.js` `Express` `MongoDB`
+
+A course project for the account side of a video platform. Express middleware checks JWTs before protected handlers run. Registration accepts separate uploads for the avatar and cover image.
 
 ## Open Source
 
-During GirlScript Summer of Code 2026, I contributed to *100 Days, 100 Web Projects*. Two examples are the amount-validation fix and the water-intake interface refactor. [Validation pull request](https://github.com/dhairyagothi/100_days_100_web_project/pull/9746) · [Water-intake pull request](https://github.com/dhairyagothi/100_days_100_web_project/pull/10872)
+### GirlScript Summer of Code 2026
 
-GitHub lists **56 merged pull requests** I authored in external repositories during the May 15 through August 15 program window with the `gssoc:approved` label. On December 5, 2026, the all-role leaderboard placed me **487th of 47,896** (top 2%). [Merged PRs](https://github.com/search?type=pullrequests&q=is%3Apr+is%3Amerged+author%3AJinansh28+-user%3AJinansh28+label%3Agssoc%3Aapproved+merged%3A2026-05-15..2026-08-15) · [Leaderboard data](https://gssoc.girlscript.org/api/leaderboard?page=10&limit=50)
+| Merged PRs | Global rank | Placement |
+| ---: | ---: | ---: |
+| **56** | **487 / 47,896** | **Top 2%** |
+
+I contributed to *100 Days, 100 Web Projects*. Two merged changes show the kind of work I did: [amount validation](https://github.com/dhairyagothi/100_days_100_web_project/pull/9746) and a [water-intake interface refactor](https://github.com/dhairyagothi/100_days_100_web_project/pull/10872).
+
+External PRs I authored with the `gssoc:approved` label, merged May 15 through August 15, 2026.
+
+All-role leaderboard on December 5, 2026. [Merged PRs](https://github.com/search?type=pullrequests&q=is%3Apr+is%3Amerged+author%3AJinansh28+-user%3AJinansh28+label%3Agssoc%3Aapproved+merged%3A2026-05-15..2026-08-15) · [Leaderboard data](https://gssoc.girlscript.org/api/leaderboard?page=10&limit=50)
 
 ## Currently Building
 
-I'm building **Co-Vibe**. One part of the project I like to point people to is the editor binding: it's where a local keystroke becomes an update other collaborators can see. [Read the collaboration code](https://github.com/Jinansh28/Co-Vibe/tree/2a612a8d57f3696c24c6100a6cda2767719bf621/packages/collaboration)
+**Co-Vibe · Collaborative editing**
+
+The editor binding is where a local keystroke becomes an update other collaborators can see. [Explore the binding](https://github.com/Jinansh28/Co-Vibe/tree/2a612a8d57f3696c24c6100a6cda2767719bf621/packages/collaboration)
 
 ## Currently Learning
 
-I'm learning image processing through the portrait at the top of this page. The Python generator uses Pillow to sample brightness into a grid and choose a character for each cell. Accounting for the extra height of a text row keeps the face in proportion. [Read the portrait generator](./scripts/generate_ascii.py)
+**Image processing · Python and Pillow**
+
+I built the portrait above to learn how pixel brightness maps to character density. Accounting for the height of a text row keeps the face in proportion. [Read the generator](./scripts/generate_ascii.py)
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/jinansh9/) · [GitHub](https://github.com/Jinansh28)
+[Connect on LinkedIn](https://www.linkedin.com/in/jinansh9/) · [Follow on GitHub](https://github.com/Jinansh28)

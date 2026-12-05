@@ -1,31 +1,38 @@
 <?xml version='1.0' encoding='utf-8'?>
-<svg role="img" aria-labelledby="title desc" font-family="Consolas, Liberation Mono, monospace" xmlns="http://www.w3.org/2000/svg" width="800" height="264" viewBox="0 0 800 264">
-  <title id="title">Public activity breakdown</title>
-  <desc id="desc">106 commits, 0 code reviews, 45 issues, 44 pull requests, June 7 through December 5, 2026.</desc>
-  <rect width="800" height="264" rx="10" fill="#0D1117" />
-  <text x="28" y="42" font-size="22" fill="#F0F6FC" font-weight="700">Activity overview</text>
-  <text x="28" y="68" font-size="14" fill="#8B949E">07 JUN - 05 DEC 2026</text>
-  <text x="28" y="107" font-size="17" fill="#8B949E">Commits</text>
-  <text x="302" y="107" font-size="19" fill="#F0F6FC" text-anchor="end" font-weight="700">106</text>
-  <text x="28" y="144" font-size="17" fill="#8B949E">Code reviews</text>
-  <text x="302" y="144" font-size="19" fill="#F0F6FC" text-anchor="end" font-weight="700">0</text>
-  <text x="28" y="181" font-size="17" fill="#8B949E">Issues</text>
-  <text x="302" y="181" font-size="19" fill="#F0F6FC" text-anchor="end" font-weight="700">45</text>
-  <text x="28" y="218" font-size="17" fill="#8B949E">Pull requests</text>
-  <text x="302" y="218" font-size="19" fill="#F0F6FC" text-anchor="end" font-weight="700">44</text>
-  <path d="M350 24 V240" stroke="#30363D" />
-  <path d="M497 132h158 M576 53v158" stroke="#39D353" stroke-width="2" />
-  <polygon points="533.06,132.00 576.00,132.00 594.23,132.00 576.00,149.83" fill="#39D353" fill-opacity=".30" stroke="#39D353" stroke-width="2" />
-  <circle cx="533.0564102564102" cy="132.0" r="3.5" fill="#0D1117" stroke="#39D353" stroke-width="2" />
-  <circle cx="576.0" cy="132.0" r="3.5" fill="#0D1117" stroke="#39D353" stroke-width="2" />
-  <circle cx="594.2307692307693" cy="132.0" r="3.5" fill="#0D1117" stroke="#39D353" stroke-width="2" />
-  <circle cx="576.0" cy="149.82564102564103" r="3.5" fill="#0D1117" stroke="#39D353" stroke-width="2" />
-  <text x="486" y="128" font-size="16" fill="#F0F6FC" text-anchor="end">54%</text>
-  <text x="486" y="147" font-size="14" fill="#8B949E" text-anchor="end">Commits</text>
-  <text x="576" y="25" font-size="16" fill="#F0F6FC" text-anchor="middle">0%</text>
-  <text x="576" y="44" font-size="14" fill="#8B949E" text-anchor="middle">Code reviews</text>
-  <text x="665" y="128" font-size="16" fill="#F0F6FC" text-anchor="start">23%</text>
-  <text x="665" y="147" font-size="14" fill="#8B949E" text-anchor="start">Issues</text>
-  <text x="576" y="232" font-size="16" fill="#F0F6FC" text-anchor="middle">23%</text>
-  <text x="576" y="251" font-size="14" fill="#8B949E" text-anchor="middle">Pull requests</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 256" width="800" height="256" role="img" aria-labelledby="title desc" font-family="Consolas, 'Liberation Mono', monospace">
+  <title id="title">Activity overview</title>
+  <desc id="desc">106 commits, 45 issues, 44 pull requests and zero reviews in public GitHub search.</desc>
+  <rect x="1" y="1" width="798" height="254" fill="#0D1117" rx="10" stroke="#30363D" />
+  <text x="24" y="35" font-size="22" fill="#F0F6FC" font-weight="700" text-anchor="start">Public activity mix</text>
+  <text x="776" y="34" font-size="16" fill="#A3AEB8" font-weight="400" text-anchor="end">195 events</text>
+  <text x="24" y="73" font-size="16" fill="#F0F6FC" font-weight="400" text-anchor="start">Commits</text>
+  <text x="360" y="73" font-size="17" fill="#39D353" font-weight="700" text-anchor="end">106</text>
+  <rect x="24" y="81" width="336" height="5" fill="#30363D" rx="2" stroke="none" />
+  <rect x="24" y="81" width="182.64615384615385" height="5" fill="#39D353" rx="2" stroke="none" />
+  <text x="24" y="117" font-size="16" fill="#F0F6FC" font-weight="400" text-anchor="start">Issues</text>
+  <text x="360" y="117" font-size="17" fill="#39D353" font-weight="700" text-anchor="end">45</text>
+  <rect x="24" y="125" width="336" height="5" fill="#30363D" rx="2" stroke="none" />
+  <rect x="24" y="125" width="77.53846153846153" height="5" fill="#39D353" rx="2" stroke="none" />
+  <text x="24" y="161" font-size="16" fill="#F0F6FC" font-weight="400" text-anchor="start">Pull requests</text>
+  <text x="360" y="161" font-size="17" fill="#39D353" font-weight="700" text-anchor="end">44</text>
+  <rect x="24" y="169" width="336" height="5" fill="#30363D" rx="2" stroke="none" />
+  <rect x="24" y="169" width="75.81538461538462" height="5" fill="#39D353" rx="2" stroke="none" />
+  <text x="24" y="205" font-size="16" fill="#F0F6FC" font-weight="400" text-anchor="start">Code reviews</text>
+  <text x="360" y="205" font-size="17" fill="#39D353" font-weight="700" text-anchor="end">0</text>
+  <rect x="24" y="213" width="336" height="5" fill="#30363D" rx="2" stroke="none" />
+  <rect x="24" y="213" width="0.0" height="5" fill="#39D353" rx="2" stroke="none" />
+  <path d="M396 50 L396 232" stroke="#30363D" fill="none" />
+  <polygon points="545.50,140.00 582.00,103.50 618.50,140.00 582.00,176.50" fill="none" stroke="#30363D" />
+  <polygon points="509.00,140.00 582.00,67.00 655.00,140.00 582.00,213.00" fill="none" stroke="#30363D" />
+  <path d="M509 140 L655 140" stroke="#30363D" fill="none" />
+  <path d="M582 67 L582 213" stroke="#30363D" fill="none" />
+  <polygon points="542.32,140.00 582.00,140.00 598.85,140.00 582.00,156.47" fill="#39D353" fill-opacity=".30" stroke="#39D353" stroke-width="2.5" />
+  <circle cx="542.3179487179488" cy="140.0" r="3.4" fill="#39D353" />
+  <circle cx="582.0" cy="140.0" r="3.4" fill="#39D353" />
+  <circle cx="598.8461538461538" cy="140.0" r="3.4" fill="#39D353" />
+  <circle cx="582.0" cy="156.47179487179488" r="3.4" fill="#39D353" />
+  <text x="502" y="144" font-size="13" fill="#A3AEB8" font-weight="400" text-anchor="end">Commits 54%</text>
+  <text x="582" y="59" font-size="13" fill="#A3AEB8" font-weight="400" text-anchor="middle">Reviews 0%</text>
+  <text x="662" y="144" font-size="13" fill="#A3AEB8" font-weight="400" text-anchor="start">Issues 23%</text>
+  <text x="582" y="232" font-size="13" fill="#A3AEB8" font-weight="400" text-anchor="middle">Pull requests 23%</text>
 </svg>
