@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='utf8'?>
+<svg aria-labelledby="title desc" font-family="Consolas, Liberation Mono, monospace" xmlns="http://www.w3.org/2000/svg" width="360" height="380" viewBox="0 0 360 380" role="img">
+  <title id="title">Problems solved by platform</title>
+  <desc id="desc">716 platform solves. LeetCode 440, GeeksforGeeks 136, CodeChef 117, Codeforces 23.</desc>
+  <style>:root{--bg:#f0f6fc;--fg:#17241b;--sub:#46564b;--panel:#fff;--edge:#c5d1ca;--accent:#176329}@media(prefers-color-scheme:dark){:root{--bg:#0d1117;--fg:#f0f6fc;--sub:#a3aeb8;--panel:#111a14;--edge:#30363d;--accent:#39d353}}</style>
+  <rect x="1" y="1" width="358" height="378" rx="10" fill="var(--bg)" stroke="var(--edge)" />
+  <text x="18" y="35" fill="var(--fg)" font-size="19" font-weight="700" text-anchor="start">Problems solved</text>
+  <circle cx="180.0" cy="116" r="55" fill="none" stroke="#55DA82" stroke-width="13" pathLength="100" stroke-dasharray="60.8025 39.1975" stroke-dashoffset="0" transform="rotate(-90 180.0 116)" />
+  <circle cx="180.0" cy="116" r="55" fill="none" stroke="#4CB4B8" stroke-width="13" pathLength="100" stroke-dasharray="18.3444 81.6556" stroke-dashoffset="-61.452513966480446" transform="rotate(-90 180.0 116)" />
+  <circle cx="180.0" cy="116" r="55" fill="none" stroke="#A38BD9" stroke-width="13" pathLength="100" stroke-dasharray="15.6908 84.3092" stroke-dashoffset="-80.44692737430168" transform="rotate(-90 180.0 116)" />
+  <circle cx="180.0" cy="116" r="55" fill="none" stroke="#E5B568" stroke-width="13" pathLength="100" stroke-dasharray="2.5623 97.4377" stroke-dashoffset="-96.7877094972067" transform="rotate(-90 180.0 116)" />
+  <text x="180.0" y="125" fill="var(--fg)" font-size="32" font-weight="700" text-anchor="middle">716</text>
+  <text x="180.0" y="144" fill="var(--sub)" font-size="13" font-weight="400" text-anchor="middle">solves</text>
+  <rect x="18" y="205" width="10" height="10" rx="2" fill="#55DA82" />
+  <text x="37" y="215" fill="var(--fg)" font-size="15" font-weight="400" text-anchor="start">LeetCode</text>
+  <text x="342" y="215" fill="var(--fg)" font-size="14" font-weight="700" text-anchor="end">440  /  61.5%</text>
+  <rect x="37" y="224" width="305" height="3" rx="1" fill="var(--edge)" />
+  <rect x="37" y="224" width="305.0" height="3" rx="1" fill="#55DA82" />
+  <rect x="18" y="247" width="10" height="10" rx="2" fill="#4CB4B8" />
+  <text x="37" y="257" fill="var(--fg)" font-size="15" font-weight="400" text-anchor="start">GeeksforGeeks</text>
+  <text x="342" y="257" fill="var(--fg)" font-size="14" font-weight="700" text-anchor="end">136  /  19.0%</text>
+  <rect x="37" y="266" width="305" height="3" rx="1" fill="var(--edge)" />
+  <rect x="37" y="266" width="94.27272727272727" height="3" rx="1" fill="#4CB4B8" />
+  <rect x="18" y="289" width="10" height="10" rx="2" fill="#A38BD9" />
+  <text x="37" y="299" fill="var(--fg)" font-size="15" font-weight="400" text-anchor="start">CodeChef</text>
+  <text x="342" y="299" fill="var(--fg)" font-size="14" font-weight="700" text-anchor="end">117  /  16.3%</text>
+  <rect x="37" y="308" width="305" height="3" rx="1" fill="var(--edge)" />
+  <rect x="37" y="308" width="81.10227272727273" height="3" rx="1" fill="#A38BD9" />
+  <rect x="18" y="331" width="10" height="10" rx="2" fill="#E5B568" />
+  <text x="37" y="341" fill="var(--fg)" font-size="15" font-weight="400" text-anchor="start">Codeforces</text>
+  <text x="342" y="341" fill="var(--fg)" font-size="14" font-weight="700" text-anchor="end">23  /  3.2%</text>
+  <rect x="37" y="350" width="305" height="3" rx="1" fill="var(--edge)" />
+  <rect x="37" y="350" width="15.943181818181818" height="3" rx="1" fill="#E5B568" />
+</svg>

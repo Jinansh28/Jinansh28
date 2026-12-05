@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf8'?>
+<svg aria-labelledby="title desc" font-family="Consolas, Liberation Mono, monospace" xmlns="http://www.w3.org/2000/svg" width="800" height="218" viewBox="0 0 800 218" role="img">
+  <title id="title">GSSoC score breakdown</title>
+  <desc id="desc">8,930 points. Contributor streak 4,360; PR contributions 3,680; community bounty tasks 650; other program points 240.</desc>
+  <style>:root{--bg:#f0f6fc;--fg:#17241b;--sub:#46564b;--panel:#fff;--edge:#c5d1ca;--accent:#176329}@media(prefers-color-scheme:dark){:root{--bg:#0d1117;--fg:#f0f6fc;--sub:#a3aeb8;--panel:#111a14;--edge:#30363d;--accent:#39d353}}</style>
+  <rect x="1" y="1" width="798" height="216" rx="10" fill="var(--bg)" stroke="var(--edge)" />
+  <text x="28" y="39" fill="var(--fg)" font-size="22" font-weight="700" text-anchor="start">GSSoC score breakdown</text>
+  <text x="772" y="39" fill="var(--accent)" font-size="22" font-weight="700" text-anchor="end">8,930 points</text>
+  <rect x="28" y="57" width="362.25195968645016" height="17" rx="1" fill="#55DA82" />
+  <rect x="391.25195968645016" y="57" width="305.5979843225084" height="17" rx="1" fill="#4CB4B8" />
+  <rect x="697.8499440089586" y="57" width="53.1545352743561" height="17" rx="1" fill="#A38BD9" />
+  <rect x="752.0044792833147" y="57" width="18.99552071668533" height="17" rx="1" fill="#E5B568" />
+  <rect x="28" y="106" width="10" height="10" rx="2" fill="#55DA82" />
+  <text x="48" y="116" fill="var(--sub)" font-size="14" font-weight="400" text-anchor="start">Contributor streak</text>
+  <text x="361" y="116" fill="var(--fg)" font-size="16" font-weight="700" text-anchor="end">4,360</text>
+  <rect x="410" y="106" width="10" height="10" rx="2" fill="#4CB4B8" />
+  <text x="430" y="116" fill="var(--sub)" font-size="14" font-weight="400" text-anchor="start">PR contributions</text>
+  <text x="743" y="116" fill="var(--fg)" font-size="16" font-weight="700" text-anchor="end">3,680</text>
+  <rect x="28" y="160" width="10" height="10" rx="2" fill="#A38BD9" />
+  <text x="48" y="170" fill="var(--sub)" font-size="14" font-weight="400" text-anchor="start">Community bounty tasks</text>
+  <text x="361" y="170" fill="var(--fg)" font-size="16" font-weight="700" text-anchor="end">650</text>
+  <rect x="410" y="160" width="10" height="10" rx="2" fill="#E5B568" />
+  <text x="430" y="170" fill="var(--sub)" font-size="14" font-weight="400" text-anchor="start">Other program points</text>
+  <text x="743" y="170" fill="var(--fg)" font-size="16" font-weight="700" text-anchor="end">240</text>
+</svg>

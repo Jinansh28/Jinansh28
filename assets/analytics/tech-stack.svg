@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='utf8'?>
+<svg aria-labelledby="title desc" font-family="Consolas, Liberation Mono, monospace" xmlns="http://www.w3.org/2000/svg" width="800" height="334" viewBox="0 0 800 334" role="img">
+  <title id="title">Development stack</title>
+  <desc id="desc">Six areas: languages, frontend, backend, databases, blockchain, and developer tooling. See the text inventory below.</desc>
+  <style>:root{--bg:#f0f6fc;--fg:#17241b;--sub:#46564b;--panel:#fff;--edge:#c5d1ca;--accent:#176329}@media(prefers-color-scheme:dark){:root{--bg:#0d1117;--fg:#f0f6fc;--sub:#a3aeb8;--panel:#111a14;--edge:#30363d;--accent:#39d353}}</style>
+  <rect x="1" y="1" width="798" height="332" rx="10" fill="var(--bg)" stroke="var(--edge)" />
+  <text x="28" y="36" fill="var(--fg)" font-size="21" font-weight="700" text-anchor="start">Development stack</text>
+  <path d="M59 192v8 l96 33 96 -33 v-8" stroke="#A38BD9" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" fill="#13231A" />
+  <path d="M155 159 l96 33 -96 33 -96 -33 Z" stroke="#A38BD9" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" fill="#15291D" />
+  <path d="M89 202l24 -8" stroke="#A38BD9" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+  <path d="M107 202l24 -8" stroke="#A38BD9" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+  <path d="M125 202l24 -8" stroke="#A38BD9" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+  <path d="M143 202l24 -8" stroke="#A38BD9" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+  <path d="M161 202l24 -8" stroke="#A38BD9" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+  <path d="M179 202l24 -8" stroke="#A38BD9" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+  <path d="M197 202l24 -8" stroke="#A38BD9" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+  <path d="M59 152v8 l96 33 96 -33 v-8" stroke="#4CB4B8" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" fill="#13231A" />
+  <path d="M155 119 l96 33 -96 33 -96 -33 Z" stroke="#4CB4B8" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" fill="#15291D" />
+  <path d="M89 162l24 -8" stroke="#4CB4B8" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+  <path d="M107 162l24 -8" stroke="#4CB4B8" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+  <path d="M125 162l24 -8" stroke="#4CB4B8" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+  <path d="M143 162l24 -8" stroke="#4CB4B8" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+  <path d="M161 162l24 -8" stroke="#4CB4B8" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+  <path d="M179 162l24 -8" stroke="#4CB4B8" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+  <path d="M197 162l24 -8" stroke="#4CB4B8" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+  <path d="M59 112v8 l96 33 96 -33 v-8" stroke="#55DA82" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" fill="#13231A" />
+  <path d="M155 79 l96 33 -96 33 -96 -33 Z" stroke="#55DA82" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" fill="#15291D" />
+  <path d="M89 122l24 -8" stroke="#55DA82" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+  <path d="M107 122l24 -8" stroke="#55DA82" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+  <path d="M125 122l24 -8" stroke="#55DA82" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+  <path d="M143 122l24 -8" stroke="#55DA82" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+  <path d="M161 122l24 -8" stroke="#55DA82" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+  <path d="M179 122l24 -8" stroke="#55DA82" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+  <path d="M197 122l24 -8" stroke="#55DA82" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+  <path d="M132 109l-10 4 10 4 M178 109l10 4 -10 4 M161 105l-12 14" stroke="#55DA82" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+  <text x="315" y="65" fill="var(--accent)" font-size="14" font-weight="700" text-anchor="start">Languages</text>
+  <text x="315" y="84" fill="var(--fg)" font-size="15" font-weight="400" text-anchor="start">TypeScript / JavaScript / C++ / Solidity / SQL</text>
+  <text x="315" y="109" fill="var(--accent)" font-size="14" font-weight="700" text-anchor="start">Frontend</text>
+  <text x="315" y="128" fill="var(--fg)" font-size="15" font-weight="400" text-anchor="start">React / Vite / Tailwind CSS</text>
+  <text x="315" y="153" fill="var(--accent)" font-size="14" font-weight="700" text-anchor="start">Backend</text>
+  <text x="315" y="172" fill="var(--fg)" font-size="15" font-weight="400" text-anchor="start">Node.js / Express / WebSockets</text>
+  <text x="315" y="197" fill="var(--accent)" font-size="14" font-weight="700" text-anchor="start">Databases</text>
+  <text x="315" y="216" fill="var(--fg)" font-size="15" font-weight="400" text-anchor="start">MongoDB / PostgreSQL</text>
+  <text x="315" y="241" fill="var(--accent)" font-size="14" font-weight="700" text-anchor="start">Blockchain</text>
+  <text x="315" y="260" fill="var(--fg)" font-size="15" font-weight="400" text-anchor="start">Ethereum / OpenZeppelin / Hardhat / ethers.js</text>
+  <text x="315" y="285" fill="var(--accent)" font-size="14" font-weight="700" text-anchor="start">DevOps and tools</text>
+  <text x="315" y="304" fill="var(--fg)" font-size="15" font-weight="400" text-anchor="start">Docker / Git / Postman</text>
+</svg>

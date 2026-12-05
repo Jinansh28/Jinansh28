@@ -33,6 +33,11 @@ From June 7 through December 5, 2026, GitHub's public search indexed **106 autho
 
 ## Coding Platforms
 
+<picture>
+  <source media="(max-width: 520px)" srcset="./assets/analytics/coding-mix-mobile.svg">
+  <img src="./assets/analytics/coding-mix.svg" width="800" alt="Solved problems by platform and share of the 716 total">
+</picture>
+
 **716 problems solved** on four platforms · [Live Codolio profile](https://codolio.com/profile/Jinansh)
 
 | Platform | Solved | Contest rating |
@@ -46,6 +51,14 @@ Snapshot from December 5, 2026. My GeeksforGeeks Problem of the Day solutions ar
 
 ## Tech Stack
 
+<picture>
+  <source media="(max-width: 520px)" srcset="./assets/analytics/tech-stack-mobile.svg">
+  <img src="./assets/analytics/tech-stack.svg" width="800" alt="Illustrated development stack with languages, frameworks, databases and tools">
+</picture>
+
+<details>
+<summary>Tech stack in plain text</summary>
+
 | Area | Tools I use |
 | :--- | :--- |
 | **Languages** | `TypeScript` `JavaScript` `C++` `Solidity` `SQL` |
@@ -54,6 +67,8 @@ Snapshot from December 5, 2026. My GeeksforGeeks Problem of the Day solutions ar
 | **Databases** | `MongoDB` `PostgreSQL` |
 | **Blockchain** | `Ethereum` `OpenZeppelin` `Hardhat` `ethers.js` |
 | **DevOps and tooling** | `Docker` `Git` `Postman` |
+
+</details>
 
 ## Projects
 
@@ -79,6 +94,13 @@ A course project for the account side of a video platform. Express middleware ch
 
 ### GirlScript Summer of Code 2026
 
+<picture>
+  <source media="(max-width: 520px)" srcset="./assets/analytics/gssoc-score-mobile.svg">
+  <img src="./assets/analytics/gssoc-score.svg" width="800" alt="GSSoC points: 4,360 contributor streak, 3,680 PR contributions, 650 community bounty tasks and 240 other points">
+</picture>
+
+**8,930 program points** on my [GSSoC participant profile](https://gssoc.girlscript.org/profile/dd4d28db-704b-4325-93da-2cf980b5cf12). The graph groups the smaller score entries under “Other program points”.
+
 | Merged PRs | Global rank | Placement |
 | ---: | ---: | ---: |
 | **56** | **487 / 47,896** | **Top 2%** |
@@ -98,6 +120,8 @@ The editor binding is where a local keystroke becomes an update other collaborat
 ## Currently Learning
 
 **Image processing · Python and Pillow**
+
+![Six grayscale samples with their matching ASCII glyphs and brightness values](./assets/analytics/brightness-to-ascii.svg)
 
 I built the portrait above to learn how pixel brightness maps to character density. Accounting for the height of a text row keeps the face in proportion. [Read the generator](./scripts/generate_ascii.py)
 

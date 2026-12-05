@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 110" width="360" height="110" role="img" aria-labelledby="title desc" font-family="Consolas, monospace">
+  <title id="title">Brightness to ASCII</title>
+  <desc id="desc">Six brightness samples from the portrait generator, from an empty cell to the densest letter.</desc>
+  <rect width="360" height="110" rx="8" fill="#0d1117" />
+  <rect x="12" y="11" width="50" height="23" rx="3" fill="#000000" stroke="#8b949e" />
+  <text x="37" y="67" text-anchor="middle" font-size="26" fill="#f0f6fc"> </text>
+  <text x="37" y="91" text-anchor="middle" font-size="13" fill="#b5c4bb">0</text>
+  <rect x="69" y="11" width="50" height="23" rx="3" fill="#1f1f1f" stroke="#8b949e" />
+  <text x="94" y="67" text-anchor="middle" font-size="26" fill="#f0f6fc">.</text>
+  <text x="94" y="91" text-anchor="middle" font-size="13" fill="#b5c4bb">31</text>
+  <rect x="126" y="11" width="50" height="23" rx="3" fill="#292929" stroke="#8b949e" />
+  <text x="151" y="67" text-anchor="middle" font-size="26" fill="#f0f6fc">:</text>
+  <text x="151" y="91" text-anchor="middle" font-size="13" fill="#b5c4bb">41</text>
+  <rect x="183" y="11" width="50" height="23" rx="3" fill="#424242" stroke="#8b949e" />
+  <text x="208" y="67" text-anchor="middle" font-size="26" fill="#f0f6fc">+</text>
+  <text x="208" y="91" text-anchor="middle" font-size="13" fill="#b5c4bb">66</text>
+  <rect x="240" y="11" width="50" height="23" rx="3" fill="#a3a3a3" stroke="#8b949e" />
+  <text x="265" y="67" text-anchor="middle" font-size="26" fill="#f0f6fc">#</text>
+  <text x="265" y="91" text-anchor="middle" font-size="13" fill="#b5c4bb">163</text>
+  <rect x="297" y="11" width="50" height="23" rx="3" fill="#ffffff" stroke="#8b949e" />
+  <text x="322" y="67" text-anchor="middle" font-size="26" fill="#f0f6fc">@</text>
+  <text x="322" y="91" text-anchor="middle" font-size="13" fill="#b5c4bb">255</text>
+</svg>
