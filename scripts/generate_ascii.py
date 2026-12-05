@@ -1,7 +1,7 @@
 """Render a photograph as plain ASCII text, a PNG and a font-independent SVG using Pillow.
 
 Example (from the repository root):
-    python scripts/generate_ascii.py .git/profile-inputs/portrait.png --preset jinansh
+    python scripts/generate_ascii.py .git/profile-inputs/portrait-front.jpg --preset front
 For another photograph, omit the preset and optionally supply --crop L T R B.
 """
 
@@ -95,6 +95,74 @@ def balance_neck(gray):
     return gray
 
 
+# Outline in source pixels for the front-facing photograph. The crop ends at the collar.
+FRONT_CROP = (208, 219, 724, 971)
+FRONT_OUTLINE = [
+    (255,428),(264,384),(280,347),(310,317),(345,295),(376,271),(415,258),
+    (455,258),(482,264),(512,261),(546,267),(579,284),(603,309),(641,340),
+    (666,369),(684,410),(692,448),(690,476),(677,515),(656,569),
+    (653,580),(663,587),(667,632),(667,686),(661,705),(650,715),
+    (636,718),(624,755),(612,785),(599,808),(595,858),(595,919),
+    (609,935),(645,971),(271,971),(304,932),(322,912),(329,883),
+    (335,808),(320,780),(310,746),(301,716),(284,709),(274,699),
+    (271,681),(272,646),(270,616),(276,588),(287,574),(272,541),
+    (262,506),(255,474),
+]
+
+
+def front_portrait(gray):
+    """Sample the new silhouette with a little ink even in its deepest hair shadows."""
+    left, top, right, bottom = FRONT_CROP
+    outline = Image.new("L", (right - left, bottom - top))
+    ImageDraw.Draw(outline).polygon([(x-left, y-top) for x,y in FRONT_OUTLINE], fill=255)
+    cells = outline.resize(gray.size, Image.Resampling.BOX).point(lambda v: 255 if v >= 128 else 0)
+    gray = ImageOps.autocontrast(gray, cutoff=(1, 2), mask=cells)
+    gray = gray.filter(ImageFilter.UnsharpMask(radius=1.15, percent=145, threshold=2))
+    gray = gray.point(lambda v: 20 + round(235 * (v / 255) ** 1.1))
+    # Feather the photographed lip contour before character selection. A steeper
+    # tone curve retains the lower-lip highlight and deepens the natural seam.
+    lip = Image.new("L", outline.size)
+    contour = [(389,750),(407,742),(437,730),(451,732),(474,725),(491,727),
+               (524,740),(545,749),(524,754),(497,765),(474,777),(449,778),
+               (426,770),(409,759)]
+    ImageDraw.Draw(lip).polygon([(x-left, y-top) for x,y in contour], fill=255)
+    # A wider feather extends a soft shadow just beyond the lip boundary.
+    halo = lip.filter(ImageFilter.MaxFilter(17)).filter(ImageFilter.GaussianBlur(7)).resize(gray.size, Image.Resampling.BOX)
+    lip = lip.filter(ImageFilter.GaussianBlur(2.5)).resize(gray.size, Image.Resampling.BOX)
+    defined = gray.point(lambda v: round(1.15 * (v - 160) + 149))
+    gray = Image.composite(defined, gray, lip)
+    # Bring out the photographed ridges and valleys within each feature.
+    # All distances are measured in the outline reference, independent of output size.
+    surround = gray.filter(ImageFilter.GaussianBlur(
+        (24 * gray.width / outline.width, 24 * gray.height / outline.height)))
+    for y in range(gray.height):
+        sy = top + (y + 0.5) * outline.height / gray.height
+        for x in range(gray.width):
+            sx = left + (x + 0.5) * outline.width / gray.width
+            nose = max(0, 1 - ((sx - 461) / 74) ** 2 - ((sy - 655) / 62) ** 2)
+            mouth = max(0, 1 - ((sx - 465) / 95) ** 2 - ((sy - 752) / 43) ** 2)
+            strength = 2.2 * nose + (1.6 - 0.75 * lip.getpixel((x, y)) / 255) * mouth
+            left_nose = max(0, 1 - ((sx - 418) / 24) ** 2 - ((sy - 650) / 37) ** 2)
+            outer_lip = max(0, halo.getpixel((x, y)) - lip.getpixel((x, y))) / 255
+            shadow = 58 * outer_lip + 20 * left_nose
+            if strength or shadow:
+                value = gray.getpixel((x, y))
+                detail = value - surround.getpixel((x, y))
+                gray.putpixel((x, y), max(0, min(255, round(value + strength * detail - shadow))))
+    gray = Image.composite(gray, Image.new("L", gray.size), cells)
+    # Blend the neck toward bilateral symmetry below the curved jaw.
+    axis = round(2 * (466-left) * gray.width / outline.width - 1)
+    for y in range(gray.height):
+        source_y = top + (y + 0.5) * outline.height / gray.height
+        for x in range((axis + 1) // 2):
+            distance = 466 - left - (x + 0.5) * outline.width / gray.width
+            jaw = max(818, 899 - 80 * (distance / 128) ** 2)
+            blend = min(1, max(0, (source_y - jaw) / 14))
+            a, b = gray.getpixel((x,y)), gray.getpixel((axis-x,y))
+            gray.putpixel((x,y), round(a + blend * (b-a)))
+    return gray
+
+
 def sample(photo, crop, preset, columns):
     photo = ImageOps.exif_transpose(photo).convert("RGBA")
     mask = photo.getchannel("A")
@@ -102,6 +170,14 @@ def sample(photo, crop, preset, columns):
         if photo.size != (1792, 2390):
             raise ValueError("The jinansh preset requires the original 1792 x 2390 photo.")
         crop = (435, 345, 1365, 1700)
+    if preset == "front":
+        # Normalize the higher-resolution JPEG to the outline reference grid.
+        if photo.size == (960, 1280):
+            photo = photo.resize((896, 1195), Image.Resampling.LANCZOS)
+            mask = photo.getchannel("A")
+        if photo.size != (896, 1195):
+            raise ValueError("The front preset requires the 896 x 1195 or 960 x 1280 front-facing portrait.")
+        crop = FRONT_CROP
     if crop:
         left, top, right, bottom = crop
         if not (0 <= left < right <= photo.width and 0 <= top < bottom <= photo.height):
@@ -118,6 +194,8 @@ def sample(photo, crop, preset, columns):
     if preset == "jinansh":
         gray = balance_face(gray)
     gray = gray.resize(size, Image.Resampling.LANCZOS)
+    if preset == "front":
+        return front_portrait(gray)
     gray = ImageOps.autocontrast(gray, cutoff=(2, 2))
     gray = gray.filter(ImageFilter.UnsharpMask(radius=1.2, percent=125, threshold=3))
     if preset == "jinansh":
@@ -202,10 +280,10 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("photo", type=Path)
     framing = parser.add_mutually_exclusive_group()
-    framing.add_argument("--preset", choices=["jinansh"])
+    framing.add_argument("--preset", choices=["jinansh", "front"])
     framing.add_argument("--crop", nargs=4, type=int, metavar=("L", "T", "R", "B"))
-    parser.add_argument("--columns", type=int, default=128)
-    parser.add_argument("--ramp", choices=RAMPS, default="fine")
+    parser.add_argument("--columns", type=int, default=44)
+    parser.add_argument("--ramp", choices=RAMPS, default="short")
     parser.add_argument("--output", type=Path, default=Path("assets/hero/portrait-ascii"),
                         help="Output filename prefix for TXT, PNG and SVG")
     args = parser.parse_args()

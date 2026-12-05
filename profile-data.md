@@ -4,7 +4,7 @@ Evidence reviewed on 5 December 2026. Counts and rankings are dated snapshots. P
 
 ## Developer introduction
 
-“I'm Jinansh Jain, a software developer and computer science student at IIIT Kota. I’m interested in backend and full-stack development, system design, blockchain and AI-powered developer tools.” The project brief supplies the field of study and interests. GitHub corroborates the developer role, blockchain and AI tooling interests. The program record also lists Jinansh as a student at IIIT Kota. [GitHub profile](https://github.com/Jinansh28) · [GSSoC participant record](https://gssoc.girlscript.org/api/leaderboard?participant=dd4d28db-704b-4325-93da-2cf980b5cf12)
+“I'm Jinansh Jain, a software developer and B.Tech student in Electronics and Communication Engineering at IIIT Kota. I’m interested in backend and full-stack development, system design, blockchain and AI-powered developer tools.” The résumé supplies the degree wording, and the project brief supplies the interests. GitHub corroborates the developer role, blockchain and AI tooling interests. The program record also lists Jinansh as a student at IIIT Kota. [GitHub profile](https://github.com/Jinansh28) · [GSSoC participant record](https://gssoc.girlscript.org/api/leaderboard?participant=dd4d28db-704b-4325-93da-2cf980b5cf12)
 
 ## Repository inventory
 
