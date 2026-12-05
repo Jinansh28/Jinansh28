@@ -45,7 +45,7 @@ Two individually attributable examples are the merged changes for amount validat
 
 - Public contact links are [GitHub](https://github.com/Jinansh28) and [LinkedIn](https://www.linkedin.com/in/jinansh9/). GitHub explicitly links this LinkedIn account. [Social account metadata](https://api.github.com/users/Jinansh28/social_accounts)
 - GeeksforGeeks practice is documented. The challenge title describes a goal and cannot substantiate a completed streak or solved count. [Challenge README](https://github.com/Jinansh28/POTD_60Challenge)
-- Pending owner input: canonical coding-profile links for any GeeksforGeeks, LeetCode, Codeforces, CodeChef, HackerRank or AtCoder accounts to feature. Ratings, counts and rankings require the matching platform record.
+- The owner supplied a public Codolio profile linking LeetCode, Codeforces, CodeChef and GeeksforGeeks. The README records a dated platform-by-platform snapshot. [Codolio profile](https://codolio.com/profile/Jinansh) · [Source data](https://api.codolio.com/profile?userKey=Jinansh)
 - Also pending: current learning priorities, current development milestones, individual responsibilities on collaborative projects, any deployment claims, and dated organizer evidence for historical GSSoC figures if desired.
 
 ## How to read the evidence

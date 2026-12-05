@@ -1,51 +1,44 @@
 <?xml version='1.0' encoding='utf-8'?>
-<svg font-family="Consolas, Liberation Mono, monospace" role="img" aria-labelledby="title desc" xmlns="http://www.w3.org/2000/svg" width="800" height="338" viewBox="0 0 800 338">
-  <title id="title">Jinansh Jain • Developer profile</title>
-  <desc id="desc">A compact ASCII self-portrait beside Jinansh’s engineering studies, tools and contact details.</desc>
-  <rect x="0" y="0" width="800" height="338" fill="#0D1117" />
-  <text font-size="10" xml:space="preserve" textLength="220" lengthAdjust="spacingAndGlyphs" x="16" y="28.6" fill="#F0F6FC">                @###### @##                 </text>
-  <text font-size="10" xml:space="preserve" textLength="220" lengthAdjust="spacingAndGlyphs" x="16" y="41.2" fill="#F0F6FC">            #.................+#@           </text>
-  <text font-size="10" xml:space="preserve" textLength="220" lengthAdjust="spacingAndGlyphs" x="16" y="53.8" fill="#F0F6FC">        #+.....++:::.:::..:::.....+         </text>
-  <text font-size="10" xml:space="preserve" textLength="220" lengthAdjust="spacingAndGlyphs" x="16" y="66.4" fill="#F0F6FC">      #...:.:+::................:....+      </text>
-  <text font-size="10" xml:space="preserve" textLength="220" lengthAdjust="spacingAndGlyphs" x="16" y="79.0" fill="#F0F6FC">     +:+.++......................:..:..+    </text>
-  <text font-size="10" xml:space="preserve" textLength="220" lengthAdjust="spacingAndGlyphs" x="16" y="91.6" fill="#F0F6FC">    #.::.............................::.:   </text>
-  <text font-size="10" xml:space="preserve" textLength="220" lengthAdjust="spacingAndGlyphs" x="16" y="104.2" fill="#F0F6FC">    .:....+.....::+++++++#+:.............   </text>
-  <text font-size="10" xml:space="preserve" textLength="220" lengthAdjust="spacingAndGlyphs" x="16" y="116.8" fill="#F0F6FC">    +...#####@@@@@@@@@@@@@@@@@#++:++:....   </text>
-  <text font-size="10" xml:space="preserve" textLength="220" lengthAdjust="spacingAndGlyphs" x="16" y="129.39999999999998" fill="#F0F6FC">     ..+@######++##@@@@@@@@#########@+..    </text>
-  <text font-size="10" xml:space="preserve" textLength="220" lengthAdjust="spacingAndGlyphs" x="16" y="142.0" fill="#F0F6FC">     #.#@######+##+##@@@##++#+######@#.     </text>
-  <text font-size="10" xml:space="preserve" textLength="220" lengthAdjust="spacingAndGlyphs" x="16" y="154.6" fill="#F0F6FC">      ##@#+:#+..@#+##@@#+++@@..+#.+#@#      </text>
-  <text font-size="10" xml:space="preserve" textLength="220" lengthAdjust="spacingAndGlyphs" x="16" y="167.2" fill="#F0F6FC">      ##@@@@@@@@@@##@@@@#####@######@##     </text>
-  <text font-size="10" xml:space="preserve" textLength="220" lengthAdjust="spacingAndGlyphs" x="16" y="179.79999999999998" fill="#F0F6FC">     @#@@@@@@@@@@##@@@@@##@@@@@@@@@@###     </text>
-  <text font-size="10" xml:space="preserve" textLength="220" lengthAdjust="spacingAndGlyphs" x="16" y="192.4" fill="#F0F6FC">     @###@@@@@@@@#@@@@@@@##@@@@@@@#####     </text>
-  <text font-size="10" xml:space="preserve" textLength="220" lengthAdjust="spacingAndGlyphs" x="16" y="205.0" fill="#F0F6FC">     @@###@@@@@@@#:+##@#+##@@@@@@######     </text>
-  <text font-size="10" xml:space="preserve" textLength="220" lengthAdjust="spacingAndGlyphs" x="16" y="217.6" fill="#F0F6FC">        ###@@@@@@@@@@@@#######@######@      </text>
-  <text font-size="10" xml:space="preserve" textLength="220" lengthAdjust="spacingAndGlyphs" x="16" y="230.2" fill="#F0F6FC">         ###@##+++++####++::+#######        </text>
-  <text font-size="10" xml:space="preserve" textLength="220" lengthAdjust="spacingAndGlyphs" x="16" y="242.79999999999998" fill="#F0F6FC">         @#########################         </text>
-  <text font-size="10" xml:space="preserve" textLength="220" lengthAdjust="spacingAndGlyphs" x="16" y="255.4" fill="#F0F6FC">           ###@@@@@@@@@@@@@@######          </text>
-  <text font-size="10" xml:space="preserve" textLength="220" lengthAdjust="spacingAndGlyphs" x="16" y="268.0" fill="#F0F6FC">           #####@@@@@@@@@@######+           </text>
-  <text font-size="10" xml:space="preserve" textLength="220" lengthAdjust="spacingAndGlyphs" x="16" y="280.59999999999997" fill="#F0F6FC">           ###++###########+++###           </text>
-  <text font-size="10" xml:space="preserve" textLength="220" lengthAdjust="spacingAndGlyphs" x="16" y="293.2" fill="#F0F6FC">           #####++++++++++++#####           </text>
-  <text font-size="10" xml:space="preserve" textLength="220" lengthAdjust="spacingAndGlyphs" x="16" y="305.8" fill="#F0F6FC">          ########################          </text>
-  <text font-size="10" xml:space="preserve" textLength="220" lengthAdjust="spacingAndGlyphs" x="16" y="318.4" fill="#F0F6FC">        +++######################+++        </text>
-  <text font-size="25" font-weight="700" x="266" y="49" fill="#39D353">Jinansh28@github</text>
-  <text font-size="18" x="266" y="76" fill="#F0F6FC">Jinansh Jain</text>
-  <path d="M266 92 H773" stroke="#8B949E" stroke-opacity="0.5" />
-  <text font-size="16" font-weight="700" x="266" y="124" fill="#39D353">Role</text>
-  <path d="M309.8 122 H383" stroke="#8B949E" stroke-dasharray="1 5" />
-  <text font-size="16" x="395" y="124" fill="#F0F6FC">Software developer</text>
-  <text font-size="16" font-weight="700" x="266" y="158" fill="#39D353">Education</text>
-  <path d="M355.8 156 H383" stroke="#8B949E" stroke-dasharray="1 5" />
-  <text font-size="16" x="395" y="158" fill="#F0F6FC">B.Tech in ECE, IIIT Kota</text>
-  <text font-size="16" font-weight="700" x="266" y="192" fill="#39D353">Languages</text>
-  <path d="M355.8 190 H383" stroke="#8B949E" stroke-dasharray="1 5" />
-  <text font-size="16" x="395" y="192" fill="#F0F6FC">TypeScript, JavaScript, C++, Solidity</text>
-  <text font-size="16" font-weight="700" x="266" y="226" fill="#39D353">Interests</text>
-  <path d="M355.8 224 H383" stroke="#8B949E" stroke-dasharray="1 5" />
-  <text font-size="16" x="395" y="226" fill="#F0F6FC">Backend, system design, blockchain</text>
-  <text font-size="16" font-weight="700" x="266" y="260" fill="#39D353">Building</text>
-  <path d="M346.6 258 H383" stroke="#8B949E" stroke-dasharray="1 5" />
-  <text font-size="16" x="395" y="260" fill="#F0F6FC">Co-Vibe / collaborative AI tooling</text>
-  <text font-size="16" font-weight="700" x="266" y="294" fill="#39D353">Contact</text>
-  <path d="M337.4 292 H383" stroke="#8B949E" stroke-dasharray="1 5" />
-  <text font-size="16" x="395" y="294" fill="#F0F6FC">linkedin.com/in/jinansh9</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" width="800" height="300" role="img" aria-labelledby="title desc" font-family="Consolas, Liberation Mono, monospace">
+  <title id="title">Jinansh Jain | Profile overview</title>
+  <desc id="desc">Single-color ASCII portrait of Jinansh Jain. Software developer and B.Tech ECE student at IIIT Kota.</desc>
+  <rect x="0" y="0" width="800" height="300" fill="#0D1117" rx="10" />
+  <rect x="10" y="10" width="214" height="280" fill="#111A14" rx="6" />
+  <text x="22" y="27.9" font-size="9" fill="#F0F6FC" textLength="185" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                @###### @##                 </text>
+  <text x="22" y="38.8" font-size="9" fill="#F0F6FC" textLength="185" lengthAdjust="spacingAndGlyphs" xml:space="preserve">            #.................+#@           </text>
+  <text x="22" y="49.7" font-size="9" fill="#F0F6FC" textLength="185" lengthAdjust="spacingAndGlyphs" xml:space="preserve">        #+.....++:::.:::..:::.....+         </text>
+  <text x="22" y="60.6" font-size="9" fill="#F0F6FC" textLength="185" lengthAdjust="spacingAndGlyphs" xml:space="preserve">      #...:.:+::................:....+      </text>
+  <text x="22" y="71.5" font-size="9" fill="#F0F6FC" textLength="185" lengthAdjust="spacingAndGlyphs" xml:space="preserve">     +:+.++......................:..:..+    </text>
+  <text x="22" y="82.4" font-size="9" fill="#F0F6FC" textLength="185" lengthAdjust="spacingAndGlyphs" xml:space="preserve">    #.::.............................::.:   </text>
+  <text x="22" y="93.3" font-size="9" fill="#F0F6FC" textLength="185" lengthAdjust="spacingAndGlyphs" xml:space="preserve">    .:....+.....::+++++++#+:.............   </text>
+  <text x="22" y="104.2" font-size="9" fill="#F0F6FC" textLength="185" lengthAdjust="spacingAndGlyphs" xml:space="preserve">    +...#####@@@@@@@@@@@@@@@@@#++:++:....   </text>
+  <text x="22" y="115.10000000000001" font-size="9" fill="#F0F6FC" textLength="185" lengthAdjust="spacingAndGlyphs" xml:space="preserve">     ..+@######++##@@@@@@@@#########@+..    </text>
+  <text x="22" y="126.0" font-size="9" fill="#F0F6FC" textLength="185" lengthAdjust="spacingAndGlyphs" xml:space="preserve">     #.#@######+##+##@@@##++#+######@#.     </text>
+  <text x="22" y="136.9" font-size="9" fill="#F0F6FC" textLength="185" lengthAdjust="spacingAndGlyphs" xml:space="preserve">      ##@#+:#+..@#+##@@#+++@@..+#.+#@#      </text>
+  <text x="22" y="147.8" font-size="9" fill="#F0F6FC" textLength="185" lengthAdjust="spacingAndGlyphs" xml:space="preserve">      ##@@@@@@@@@@##@@@@#####@######@##     </text>
+  <text x="22" y="158.70000000000002" font-size="9" fill="#F0F6FC" textLength="185" lengthAdjust="spacingAndGlyphs" xml:space="preserve">     @#@@@@@@@@@@##@@@@@##@@@@@@@@@@###     </text>
+  <text x="22" y="169.6" font-size="9" fill="#F0F6FC" textLength="185" lengthAdjust="spacingAndGlyphs" xml:space="preserve">     @###@@@@@@@@#@@@@@@@##@@@@@@@#####     </text>
+  <text x="22" y="180.5" font-size="9" fill="#F0F6FC" textLength="185" lengthAdjust="spacingAndGlyphs" xml:space="preserve">     @@###@@@@@@@#:+##@#+##@@@@@@######     </text>
+  <text x="22" y="191.4" font-size="9" fill="#F0F6FC" textLength="185" lengthAdjust="spacingAndGlyphs" xml:space="preserve">        ###@@@@@@@@@@@@#######@######@      </text>
+  <text x="22" y="202.3" font-size="9" fill="#F0F6FC" textLength="185" lengthAdjust="spacingAndGlyphs" xml:space="preserve">         ###@##+++++####++::+#######        </text>
+  <text x="22" y="213.20000000000002" font-size="9" fill="#F0F6FC" textLength="185" lengthAdjust="spacingAndGlyphs" xml:space="preserve">         @#########################         </text>
+  <text x="22" y="224.1" font-size="9" fill="#F0F6FC" textLength="185" lengthAdjust="spacingAndGlyphs" xml:space="preserve">           ###@@@@@@@@@@@@@@######          </text>
+  <text x="22" y="235.0" font-size="9" fill="#F0F6FC" textLength="185" lengthAdjust="spacingAndGlyphs" xml:space="preserve">           #####@@@@@@@@@@######+           </text>
+  <text x="22" y="245.9" font-size="9" fill="#F0F6FC" textLength="185" lengthAdjust="spacingAndGlyphs" xml:space="preserve">           ###++###########+++###           </text>
+  <text x="22" y="256.8" font-size="9" fill="#F0F6FC" textLength="185" lengthAdjust="spacingAndGlyphs" xml:space="preserve">           #####++++++++++++#####           </text>
+  <text x="22" y="267.70000000000005" font-size="9" fill="#F0F6FC" textLength="185" lengthAdjust="spacingAndGlyphs" xml:space="preserve">          ########################          </text>
+  <text x="22" y="278.6" font-size="9" fill="#F0F6FC" textLength="185" lengthAdjust="spacingAndGlyphs" xml:space="preserve">        +++######################+++        </text>
+  <text x="251" y="48" font-size="16" fill="#39D353">Jinansh28@github</text>
+  <text x="249" y="98" font-size="43" fill="#F0F6FC" font-weight="700">Jinansh Jain</text>
+  <text x="251" y="130" font-size="21" fill="#F0F6FC">Software developer</text>
+  <path d="M251 150 H768" stroke="#30363D" />
+  <rect x="251" y="149" width="42" height="3" fill="#39D353" rx="0" />
+  <text x="251" y="179" font-size="16" fill="#8B949E">Education</text>
+  <text x="360" y="179" font-size="16" fill="#F0F6FC">B.Tech in ECE, IIIT Kota</text>
+  <text x="251" y="209" font-size="16" fill="#8B949E">Focus</text>
+  <text x="360" y="209" font-size="16" fill="#F0F6FC">Collaborative AI tools / Co-Vibe</text>
+  <text x="251" y="239" font-size="16" fill="#8B949E">Interests</text>
+  <text x="360" y="239" font-size="16" fill="#F0F6FC">Backend, system design, blockchain</text>
+  <text x="251" y="269" font-size="16" fill="#8B949E">Contact</text>
+  <text x="360" y="269" font-size="16" fill="#F0F6FC">linkedin.com/in/jinansh9</text>
 </svg>
